@@ -222,6 +222,8 @@ Run:
 
 ## Organization
 
+The screenshots below show simulated droplet signals from the test data generator ([data_generator.py](data_generator.py)), not measurements.
+
 1. #### LASER CONTROLS:
     ![ScreenShot](/images/laser_controls.png?raw=true)
 
