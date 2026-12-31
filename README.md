@@ -264,12 +264,3 @@ For interactions in our team and with the community applies the [GOSH Code of Co
 ## License
 
 Apache 2.0
-
-
----
-
-#### Contacts
-
-Joaquín Acosta - Pontificia Universidad Católica de Chile
-Tobias Wenzel - Pontificia Universidad Católica de Chile
-Kendra Nyberg - Calico Life Sciences LLC
